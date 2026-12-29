@@ -1,5 +1,11 @@
-so what basically happened in this lab was that with script input in search box to check whether the site is vulnerable to XSS or not.
+so what basically happened in this lab was that with script input in search box to check
+whether the site is vulnerable to XSS or not.
+
 <script>alert(1)</script>
+
 So I found out that the site is vulnerable for the attacks.
-So an attacker can send a link of the website with masking some JavaScript script inside the link and the user thinking that the link is off the website will click on it and the script will execute in the browser of the user.
+So an attacker can send a link of the website with masking some JavaScript script inside
+the link and the user thinking that the link is off the website will click on it and the script
+will execute in the browser of the user.
+
 Which is actually like the link was actually from the website but some script was embedded in it.
