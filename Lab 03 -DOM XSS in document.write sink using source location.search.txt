@@ -17,7 +17,7 @@ So with a simple search like this.
 "><script>alert(1)</script>
 
 It first closes the the image tag. and then adds the script alert(1).
-The kitchen does execute without encoding.
+The query does execute without encoding.
 
 So what we can do is that instead of document.write, we can use alternative like .text content so the browser treats it strictly as text.
 
