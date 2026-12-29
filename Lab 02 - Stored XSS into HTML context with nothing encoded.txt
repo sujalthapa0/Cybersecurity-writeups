@@ -1,0 +1,5 @@
+After finding out that the website doesn't have security measures against XSS attack,
+That mean it takes user input raw and doesn't encode it.
+So we can just paste some script in the comments and while loading the page for some user it will run automatically on the browser of some normal user who's trying to access the website.
+
+So the precaution for this type of attack is that we don't have to like take the user input with 100% trust. First we will validate the user input and then we will encode it into plain text counterpart. By that we can stay safe from these type of attacks.

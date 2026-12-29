@@ -1,0 +1,25 @@
+In this lab, the search bar did validate and encoded the user input.
+But in the source there is some vulnerability where it takes query and directly run it.
+
+<script>
+                        function trackSearch(query) {
+                            document.write('<img src="/resources/images/tracker.gif?searchTerms='+query+'">');
+                        }
+                        var query = (new URLSearchParams(window.location.search)).get('search');
+                        if(query) {
+                            trackSearch(query);
+                        }
+</script>
+
+So what I found here is that in the tracksearch it takes query and just add it here with the document.write.
+
+So with a simple search like this.
+"><script>alert(1)</script>
+
+It first closes the the image tag. and then adds the script alert(1).
+The kitchen does execute without encoding.
+
+So what we can do is that instead of document.write, we can use alternative like .text content so the browser treats it strictly as text.
+
+document.getElementById
+element.textContent=query
