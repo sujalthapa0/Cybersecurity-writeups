@@ -1,0 +1,15 @@
+innerHTML flaw-
+
+The innerHTML do prevent the script from running, but it does not do any protection
+against the loading images.
+
+In the image tags if we if we input some script with onerror  it will get executed 
+if the image source address is invalid.
+
+<img src="invalid" onerror="alert(1)">
+
+AVOID innerHTML for user content.
+use textContent.
+
+if you have to use innerHTML run the string through sanitizer
+like DOMPurify first.
