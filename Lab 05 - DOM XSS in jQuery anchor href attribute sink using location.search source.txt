@@ -1,0 +1,23 @@
+So what happens is that the browser keeps a track of the flow of 
+pages like from where the user came and where to go back when he clicks back.
+
+So the browser had to take the address from the URL tab of the user.
+
+ But in this lab the developer took the URL blindly from the browser 
+and used it as destination address.
+
+So in the return column we inject some malicious JavaScript
+ code which get executed when the user clicks return or back.
+
+returnPath=javascript:alert(document.cookie)
+
+The part of the code which was problem-
+
+$(function() {
+    $('#backLink').attr("href", (new URLSearchParams(window.location.search)).get('returnPath'));
+ });
+
+Here we can see that it use the return path without any validation directly to the URL for backlink.
+
+
+
